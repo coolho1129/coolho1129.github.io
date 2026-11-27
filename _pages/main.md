@@ -156,7 +156,7 @@ I received my <strong>B.S.</strong> in <a href="https://computer.knu.ac.kr/">Com
   <div class="org-main">
     <div class="org-name"><a href="https://www.etri.re.kr/kor/sub6/sub6_01020101.etri?departCode=150&amp;departInfoCode=265">AI Infrastructure Research Lab</a>, ETRI</div>
     <div class="org-role">Research Intern<span class="org-sep">·</span>Daegu, South Korea</div>
-    <div class="org-detail">Mentor: <a href="https://scholar.google.com/citations?user=5xetTUwAAAAJ">Pyong-Kun Kim</a></div>
+    <div class="org-detail">Mentor: <a href="https://scholar.google.com/citations?user=5xetTUwAAAAJ">Pyong-Kun Kim</a> (Principal Researcher)</div>
   </div>
   <div class="org-date">Jan 2024 – Feb 2024</div>
 </div>
