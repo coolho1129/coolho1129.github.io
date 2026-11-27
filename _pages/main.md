@@ -28,9 +28,11 @@ I received my <strong>B.S.</strong> in <a href="https://computer.knu.ac.kr/">Com
   <span class="interests-label">Research interests</span>
   <ul class="interest-grid">
     <li>3D Human &amp; Hand Reconstruction</li>
+    <li>3D Gaussian Splatting &amp; Animatable Avatars</li>
     <li>3D Pose &amp; Mesh Estimation</li>
     <li>Vision-Language Models</li>
     <li>Vision-Language-Action Models</li>
+    <li>Dexterous Robotic Manipulation</li>
   </ul>
 </div>
 <!-- On phones the sidebar links are folded behind "Follow"; this row shows them inline there -->
