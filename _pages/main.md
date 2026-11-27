@@ -38,7 +38,7 @@ I received my <strong>B.S.</strong> in <a href="https://computer.knu.ac.kr/">Com
   <a href="mailto:coolho1129@unist.ac.kr">{% include social-icon.html name="email" %}Email</a>
   <a href="https://scholar.google.com/citations?user=SW-_ah8AAAAJ&amp;hl=ko">{% include social-icon.html name="scholar" %}Google Scholar</a>
   <a href="https://github.com/coolho1129">{% include social-icon.html name="github" %}GitHub</a>
-  <a href="https://www.linkedin.com/in/chanho-kim-891a542a2">{% include social-icon.html name="linkedin" %}LinkedIn</a>
+  <a href="https://www.linkedin.com/in/coolho1129">{% include social-icon.html name="linkedin" %}LinkedIn</a>
   <a href="/files/Chanho_Kim_CV.pdf">{% include social-icon.html name="cv" %}CV</a>
 </div>
 </div>
@@ -152,7 +152,7 @@ I received my <strong>B.S.</strong> in <a href="https://computer.knu.ac.kr/">Com
 <div class="org">
   <div class="org-logo"><img src="/images/logos/etri.png" alt="ETRI logo" width="240" height="240"></div>
   <div class="org-main">
-    <div class="org-name"><a href="https://www.etri.re.kr/kor/sub6/sub6_01020101.etri?departCode=150&amp;departInfoCode=265">AI Infrastructure Lab</a>, ETRI</div>
+    <div class="org-name"><a href="https://www.etri.re.kr/kor/sub6/sub6_01020101.etri?departCode=150&amp;departInfoCode=265">AI Infrastructure Research Lab</a>, ETRI</div>
     <div class="org-role">Research Intern<span class="org-sep">·</span>Daegu, South Korea</div>
     <div class="org-detail">Mentor: <a href="https://scholar.google.com/citations?user=5xetTUwAAAAJ">Pyong-Kun Kim</a></div>
   </div>
@@ -176,8 +176,8 @@ I received my <strong>B.S.</strong> in <a href="https://computer.knu.ac.kr/">Com
   <div class="award-icon"><span aria-hidden="true">🏆</span></div>
   <div class="org-main">
     <div class="org-name">Best Paper Presentation Award</div>
-    <div class="org-role">The 19th IeMeK Symposium on Embedded Technology (ISET 2024)</div>
-    <div class="org-detail">Institute of Embedded Engineering of Korea (IeMeK)</div>
+    <div class="org-role">The 19th IEMEK Symposium on Embedded Technology (ISET 2024)</div>
+    <div class="org-detail">Institute of Embedded Engineering of Korea (IEMEK)</div>
   </div>
   <div class="org-date">May 2024</div>
 </div>
@@ -186,7 +186,7 @@ I received my <strong>B.S.</strong> in <a href="https://computer.knu.ac.kr/">Com
   <div class="org-main">
     <div class="org-name">Excellence Award</div>
     <div class="org-role">Daegyeong SW Industry-Academia Project Competition</div>
-    <div class="org-detail">Software Education Institute, Kyungpook National University</div>
+    <div class="org-detail">Software Education Center, Kyungpook National University</div>
   </div>
   <div class="org-date">Dec 2023</div>
 </div>
@@ -195,7 +195,7 @@ I received my <strong>B.S.</strong> in <a href="https://computer.knu.ac.kr/">Com
   <div class="org-main">
     <div class="org-name">Encouragement Award</div>
     <div class="org-role">Daegyeong University Student AI Programming Competition</div>
-    <div class="org-detail">Software Education Institute, Kyungpook National University</div>
+    <div class="org-detail">Software Education Center, Kyungpook National University</div>
   </div>
   <div class="org-date">Dec 2023</div>
 </div>
