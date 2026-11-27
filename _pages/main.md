@@ -210,4 +210,17 @@ I received my <strong>B.S.</strong> in <a href="https://computer.knu.ac.kr/">Com
 </div>
 </div>
 </section>
+<section id="service">
+<h2>Academic Service</h2>
+<div class="orgs">
+<div class="org">
+  <div class="award-icon"><span aria-hidden="true">📝</span></div>
+  <div class="org-main">
+    <div class="org-name">Reviewer</div>
+    <div class="org-role"><a href="https://gsr-vlm.org/">Workshop on Geometric &amp; Spatial Reasoning in Vision-Language Models (GSR-VLM)</a> @ AAAI 2027</div>
+  </div>
+  <div class="org-date">2026</div>
+</div>
+</div>
+</section>
 </div>
