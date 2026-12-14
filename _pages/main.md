@@ -224,5 +224,169 @@ I received my <strong>B.S.</strong> in <a href="https://computer.knu.ac.kr/">Com
   </div>
 </div>
 </div>
+  <style>
+  #press .media-entry {
+    display: grid;
+    grid-template-columns: 7.5rem minmax(0, 1fr);
+    gap: 1rem;
+    align-items: start;
+    scroll-margin-top: 5rem;
+  }
+
+  #press .media-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .45rem;
+  }
+
+  #press .media-body {
+    min-width: 0;
+  }
+
+  #press .media-body .pub-title {
+    margin-top: 0;
+  }
+
+  #press .media-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+  }
+
+  #press .media-links .pub-btn {
+    white-space: normal;
+  }
+
+  #press .media-lang {
+    font-size: .72em;
+    opacity: .75;
+    margin-left: .25em;
+  }
+
+  @media (max-width: 600px) {
+    #press .media-entry {
+      grid-template-columns: minmax(0, 1fr);
+      gap: .65rem;
+    }
+
+    #press .media-meta {
+      flex-direction: row;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+  }
+</style>
+
+<section id="press">
+<h2>Media Coverage</h2>
+<div class="card">
+<article class="pub-row media-entry" id="press-instanthand">
+  <div class="media-meta">
+    <time class="pub-date" datetime="2026-12-14">Dec 2026</time>
+    <span class="venue-pill venue-pill--intl">NeurIPS 2026</span>
+  </div>
+
+  <div class="media-body">
+    <h4 class="pub-title">
+      Creating Animatable 3D Hand Avatars from a Single Photo in 3 Seconds
+    </h4>
+
+    <p class="pub-related">
+      Media coverage of <strong>InstantHand</strong>, my first-author NeurIPS 2026 paper.
+    </p>
+
+    <div class="pub-links media-links">
+
+      <a class="pub-btn"
+         href="https://www.unist.ac.kr/unist/center/press.do?article.offset=0&amp;articleLimit=10&amp;articleNo=312413&amp;mode=view"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        UNIST News
+      </a>
+
+      <a class="pub-btn"
+         href="https://www.yna.co.kr/view/AKR20261214158700057"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        Yonhap News
+      </a>
+
+      <a class="pub-btn"
+         href="https://www.newsis.com/view/NISX20261214_0003907425"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        Newsis
+      </a>
+
+      <a class="pub-btn"
+         href="https://www.news1.kr/local/ulsan/6385666"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        News1
+      </a>
+
+      <a class="pub-btn"
+         href="https://www.kmib.co.kr/article/20261214500512"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        Kookmin Ilbo
+      </a>
+
+      <a class="pub-btn"
+         href="https://biz.heraldcorp.com/article/10968417"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        Herald Business
+      </a>
+
+      <a class="pub-btn"
+         href="https://en.sedaily.com/business/2026/12/14/just-send-a-hand-photo-3d-hand-avatar-in-3-seconds"
+         hreflang="en" target="_blank" rel="noopener noreferrer">
+        Seoul Economic Daily
+        <span class="media-lang">EN</span>
+      </a>
+
+      <a class="pub-btn"
+         href="https://view.asiae.co.kr/article/2026121409461214999"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        Asia Economy
+      </a>
+
+      <a class="pub-btn"
+         href="https://www3.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=01295606645678520"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        Edaily
+      </a>
+
+      <a class="pub-btn"
+         href="https://m.dongascience.com/ko/news/81387"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        Dong-A Science
+      </a>
+
+      <a class="pub-btn"
+         href="https://comm.inews24.com/v/2036843"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        iNews24
+      </a>
+
+      <a class="pub-btn"
+         href="https://www.aitimes.kr/news/articleView.html?idxno=43205"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        Artificial Intelligence Newspaper
+      </a>
+
+      <a class="pub-btn"
+         href="https://www.viva100.com/article/20261214501140"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        Bridge Economy
+      </a>
+
+      <a class="pub-btn"
+         href="https://www1.jcntv.co.kr/news_list.html?bid=120239&amp;botype=LIS_B06_01&amp;page=1&amp;query=view&amp;table=BBs02"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        JCN Ulsan
+      </a>
+
+    </div>
+  </div>
+</article>
+</div>
+</section>
 </section>
 </div>
