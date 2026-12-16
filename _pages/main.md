@@ -224,7 +224,8 @@ I received my <strong>B.S.</strong> in <a href="https://computer.knu.ac.kr/">Com
   </div>
 </div>
 </div>
-  <style>
+</section>
+<style>
   #press .media-entry {
     display: grid;
     grid-template-columns: 7.5rem minmax(0, 1fr);
@@ -299,15 +300,52 @@ I received my <strong>B.S.</strong> in <a href="https://computer.knu.ac.kr/">Com
     <div class="pub-links media-links">
 
       <a class="pub-btn"
-         href="https://www.unist.ac.kr/unist/center/press.do?article.offset=0&amp;articleLimit=10&amp;articleNo=312413&amp;mode=view"
-         hreflang="ko" target="_blank" rel="noopener noreferrer">
-        UNIST News
-      </a>
-
-      <a class="pub-btn"
          href="https://www.yna.co.kr/view/AKR20261214158700057"
          hreflang="ko" target="_blank" rel="noopener noreferrer">
         Yonhap News
+      </a>
+
+      <a class="pub-btn"
+         href="https://go.seoul.co.kr/news/newsView.php?id=20261214500020"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        Seoul Shinmun
+      </a>
+
+      <a class="pub-btn"
+         href="https://www.kmib.co.kr/article/20261214500512"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        Kookmin Ilbo
+      </a>
+
+      <a class="pub-btn"
+         href="https://m.sedaily.com/article/20126193"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        Seoul Economic Daily
+      </a>
+
+      <a class="pub-btn"
+         href="https://en.sedaily.com/business/2026/12/14/just-send-a-hand-photo-3d-hand-avatar-in-3-seconds"
+         hreflang="en" target="_blank" rel="noopener noreferrer">
+        Seoul Economic Daily
+        <span class="media-lang">EN</span>
+      </a>
+
+      <a class="pub-btn"
+         href="https://biz.heraldcorp.com/article/10968417"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        Herald Business
+      </a>
+
+      <a class="pub-btn"
+         href="https://www3.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=01295606645678520"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        Edaily
+      </a>
+
+      <a class="pub-btn"
+         href="https://view.asiae.co.kr/article/2026121409461214999"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        Asia Economy
       </a>
 
       <a class="pub-btn"
@@ -320,37 +358,6 @@ I received my <strong>B.S.</strong> in <a href="https://computer.knu.ac.kr/">Com
          href="https://www.news1.kr/local/ulsan/6385666"
          hreflang="ko" target="_blank" rel="noopener noreferrer">
         News1
-      </a>
-
-      <a class="pub-btn"
-         href="https://www.kmib.co.kr/article/20261214500512"
-         hreflang="ko" target="_blank" rel="noopener noreferrer">
-        Kookmin Ilbo
-      </a>
-
-      <a class="pub-btn"
-         href="https://biz.heraldcorp.com/article/10968417"
-         hreflang="ko" target="_blank" rel="noopener noreferrer">
-        Herald Business
-      </a>
-
-      <a class="pub-btn"
-         href="https://en.sedaily.com/business/2026/12/14/just-send-a-hand-photo-3d-hand-avatar-in-3-seconds"
-         hreflang="en" target="_blank" rel="noopener noreferrer">
-        Seoul Economic Daily
-        <span class="media-lang">EN</span>
-      </a>
-
-      <a class="pub-btn"
-         href="https://view.asiae.co.kr/article/2026121409461214999"
-         hreflang="ko" target="_blank" rel="noopener noreferrer">
-        Asia Economy
-      </a>
-
-      <a class="pub-btn"
-         href="https://www3.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=01295606645678520"
-         hreflang="ko" target="_blank" rel="noopener noreferrer">
-        Edaily
       </a>
 
       <a class="pub-btn"
@@ -378,15 +385,32 @@ I received my <strong>B.S.</strong> in <a href="https://computer.knu.ac.kr/">Com
       </a>
 
       <a class="pub-btn"
+         href="https://www.veritas-a.com/news/articleView.html?idxno=642854"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        Veritas Alpha
+      </a>
+
+      <a class="pub-btn"
+         href="https://www.ulsanpress.net/news/articleView.html?idxno=589028"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        Ulsan Press
+      </a>
+
+      <a class="pub-btn"
          href="https://www1.jcntv.co.kr/news_list.html?bid=120239&amp;botype=LIS_B06_01&amp;page=1&amp;query=view&amp;table=BBs02"
          hreflang="ko" target="_blank" rel="noopener noreferrer">
         JCN Ulsan
+      </a>
+
+      <a class="pub-btn"
+         href="https://www.unist.ac.kr/unist/center/press.do?article.offset=0&amp;articleLimit=10&amp;articleNo=312413&amp;mode=view"
+         hreflang="ko" target="_blank" rel="noopener noreferrer">
+        UNIST News
       </a>
 
     </div>
   </div>
 </article>
 </div>
-</section>
 </section>
 </div>
