@@ -5,7 +5,7 @@ redirect_from:
   - /about/
 author_profile: true
 classes: wide
-description: "Chanho Kim (김찬호) | UNIST researcher in 3D vision and hand reconstruction."
+description: "Chanho Kim (김찬호) is a UNIST researcher in 3D vision and hand reconstruction."
 ---
 <div class="home" markdown="0">
 <section id="about">
@@ -124,7 +124,7 @@ I received my <strong>B.S.</strong> in <a href="https://computer.knu.ac.kr/">Com
   <div class="org-logo"><img src="/images/logos/unist.png" alt="UNIST logo" width="240" height="240"></div>
   <div class="org-main">
     <div class="org-name">Ulsan National Institute of Science and Technology (UNIST)</div>
-    <div class="org-role">M.S./Ph.D. in Artificial Intelligence<span class="org-sep">·</span>Ulsan, South Korea</div>
+    <div class="org-role">Combined M.S./Ph.D. in Artificial Intelligence<span class="org-sep">·</span>Ulsan, South Korea</div>
     <div class="org-detail">Artificial Intelligence Graduate School (AIGS)</div>
   </div>
   <div class="org-date">Sep 2025 – Present</div>
@@ -215,6 +215,13 @@ I received my <strong>B.S.</strong> in <a href="https://computer.knu.ac.kr/">Com
 <section id="service">
 <h2>Academic Service</h2>
 <div class="orgs">
+<div class="org">
+  <div class="award-icon"><span aria-hidden="true">📝</span></div>
+  <div class="org-main">
+    <div class="org-name">Reviewer</div>
+    <div class="org-role"><a href="https://cvpr.thecvf.com/Conferences/2027">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2027)</a></div>
+  </div>
+</div>
 <div class="org">
   <div class="award-icon"><span aria-hidden="true">📝</span></div>
   <div class="org-main">
